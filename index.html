@@ -131,9 +131,9 @@ main{padding-top:calc(var(--hh))}
 /* reveal */
 .rv{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}.rv.in{opacity:1;transform:none}
 /* overlay */
-.ov{position:fixed;inset:0;z-index:60;display:none}
+.ov{position:fixed;inset:0;z-index:45;display:none}.pn:focus{outline:none}
 .ov.on{display:block}
-.bd{position:absolute;inset:0;background:rgba(8,7,6,.62);-webkit-backdrop-filter:blur(14px) saturate(.8);backdrop-filter:blur(14px) saturate(.8);opacity:0;transition:opacity .4s var(--ease)}
+.bd{position:absolute;inset:var(--hh) 0 0;background:rgba(8,7,6,.62);-webkit-backdrop-filter:blur(14px) saturate(.8);backdrop-filter:blur(14px) saturate(.8);opacity:0;transition:opacity .4s var(--ease)}
 .ov.show .bd{opacity:1}
 .stage{position:absolute;left:0;right:0;bottom:0;top:var(--hh);display:grid;place-items:center;padding:16px 16px calc(16px + env(safe-area-inset-bottom));pointer-events:none}
 .pn{pointer-events:auto;position:relative;width:min(720px,100%);max-height:calc(100dvh - var(--hh) - 32px - env(safe-area-inset-bottom));overflow:auto;overscroll-behavior:contain;background:var(--bg2);border-radius:22px;box-shadow:0 0 0 1px rgba(243,238,229,.14),0 40px 90px -20px rgba(0,0,0,.9);will-change:transform}
@@ -219,7 +219,7 @@ main{padding-top:calc(var(--hh))}
     <div class="more" data-t="k3m"><p>豊洲で厳選した旬の魚介に、締め・寝かせ・火入れといった江戸前の技を丁寧に施し、素材の力を最大限に引き出します。</p><p>技と遊び心が織りなす、新たな江戸前鮨の表現。</p></div>
    </article>
    <article class="card rv" tabindex="0" role="button" data-href="#menu" data-hl="seemenu">
-    <div class="ph glyph"><span>一期一会</span></div>
+    <div class="ph glyph"><span>献立</span></div>
     <div class="cb"><span class="tag" data-t="k4t">おまかせコース</span><h3 data-t="k4h">その日最良の献立</h3><p data-t="k4p">39,600円（別途サービス料10%）</p></div>
     <div class="more" data-t="k4m"><p>その日最良の食材を厳選し、料理人が最も美しい流れに仕立てる特別な献立です。内容は仕入れや熟成の進み具合によって変わり、まさに“一期一会”の味わいをご体験いただけます。</p><p>おまかせコース：39,600円（別途サービス料10%）</p><p>価格は、仕入れ状況により変化する場合がございます。コース料金の詳細は、予約サイトにてご確認ください。</p></div>
    </article>
