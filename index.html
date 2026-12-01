@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>【公式】人形町 すし風月(かき) | 東京・人形町の寿司店</title>
+<meta name="description" content="ミシュラン三つ星を獲得し続けた寿司職人・柿沼利治氏が手がける、人形町の寿司店「すし風月」。赤酢と米酢を合わせた独自のシャリと厳選されたネタが織りなす、一体感ある至極の一貫をご堪能ください。">
+<meta name="theme-color" content="#141210">
+<meta property="og:title" content="人形町 すし風月(かき)">
+<meta property="og:type" content="restaurant">
+<meta property="og:image" content="img/counter.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/counter-800.webp" imagesrcset="img/counter-800.webp 800w, img/counter.webp 1600w" imagesizes="100vw">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"人形町 すし風月(かき)","alternateName":"Ningyocho Sushi Kaki","servesCuisine":"Sushi","url":"https://ningyocho-sushi-kaki.com/","acceptsReservations":"https://omakase.in/ja/r/es997064","address":{"@type":"PostalAddress","streetAddress":"日本橋人形町 2-5-1","addressLocality":"中央区","addressRegion":"東京都","addressCountry":"JP"}}</script>
+<style>
+/* VOICE  静かで格調高い。言葉は少なく、灯りと白木で語る。
+   IDEA   夜のカウンターに灯る行灯。暗い店内で手元だけが照らされる。
+   PICTURE 実店舗の白木カウンター・行灯・紅葉の写真を大きく。写真のないカードは書の一字。
+   COLOUR 墨 #141210 / 白木 #e4d2b2 / 和紙 #f3eee5 。昼夜とも同じ夜の配色。
+   TYPE   見出し Shippori Mincho B1、本文 Zen Kaku Gothic New。
+   LAYOUT 固定ヘッダー直下からヒーロー。カードは均等グリッド、スマホは小3列・大2列。 */
+:root{color-scheme:dark;--bg:#141210;--bg2:#1c1915;--bg3:#24201b;--ink:#f3eee5;--mut:#a89d8e;--wood:#e4d2b2;--line:rgba(243,238,229,.12);--hh:60px;--g:clamp(12px,2.2vw,24px);--r:18px;--ease:cubic-bezier(.2,.8,.2,1);--max:1200px;--pad:max(4.5vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--hh) + 16px);scrollbar-gutter:stable;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.min{font-family:"Shippori Mincho B1",serif;font-weight:500;letter-spacing:.04em}
+h1,h2,h3{margin:0;line-height:1.35;text-wrap:balance}
+p{margin:0 0 1em}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--wood);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top);background:rgba(20,18,16,.78);-webkit-backdrop-filter:saturate(1.4) blur(18px);backdrop-filter:saturate(1.4) blur(18px);border-bottom:1px solid var(--line)}
+.hd .wrap{height:60px;display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:baseline;gap:8px;text-decoration:none;white-space:nowrap}
+.brand small{font-size:12px;color:var(--mut)}.brand b{font:500 20px "Shippori Mincho B1",serif;letter-spacing:.12em}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{padding:8px 14px;border-radius:99px;text-decoration:none;font-size:14px;color:var(--mut);transition:color .2s,background .2s}
+.nav a:hover{color:var(--ink);background:rgba(243,238,229,.06)}.nav a[aria-current=page]{color:var(--ink)}
+.lang{font-size:13px;padding:8px 10px;border-radius:99px;color:var(--mut);min-height:40px}.lang:hover{color:var(--ink)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:99px;background:var(--wood);color:#1a1612;font-weight:500;font-size:15px;text-decoration:none;white-space:nowrap;transition:transform .25s var(--ease),background .2s}
+.cta:hover{background:#efe0c4;transform:translateY(-1px)}.cta:active{transform:scale(.97)}
+.cta.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px rgba(243,238,229,.35)}.cta.ghost:hover{background:rgba(243,238,229,.08)}
+.hd .cta{min-height:38px;padding:0 18px;font-size:14px}
+.burger{display:none;width:44px;height:44px;border-radius:50%;position:relative}
+.burger i{position:absolute;left:13px;right:13px;height:1.5px;background:var(--ink);transition:transform .3s var(--ease)}
+.burger i:first-child{top:18px}.burger i:last-child{top:25px}
+.burger[aria-expanded=true] i:first-child{transform:translateY(3.5px) rotate(45deg)}.burger[aria-expanded=true] i:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+.mnav{display:none}
+@media(max-width:860px){.nav{display:none}.burger{display:block}.hd-r{margin-left:auto}.hd .wrap{gap:6px}
+ .mnav{display:grid;position:fixed;z-index:49;left:0;right:0;top:var(--hh);background:rgba(20,18,16,.96);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);padding:8px var(--pad) 20px;border-bottom:1px solid var(--line);transform:translateY(-8px);opacity:0;visibility:hidden;transition:.3s var(--ease)}
+ .mnav.on{transform:none;opacity:1;visibility:visible}
+ .mnav a{padding:14px 4px;border-bottom:1px solid var(--line);text-decoration:none;font:500 18px "Shippori Mincho B1",serif}}
+@media(max-width:420px){.brand small{display:none}.hd .cta{padding:0 14px}}
+.hd-r{display:flex;align-items:center;gap:6px}
+/* views */
+main{padding-top:calc(var(--hh))}
+.view{display:none}.view.on{display:block;animation:vin .5s var(--ease)}
+@keyframes vin{from{opacity:0;transform:translateY(10px)}}
+.band{padding:clamp(48px,7vw,96px) 0}
+.band+.band{padding-top:0}
+.head2{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:clamp(18px,2.6vw,28px)}
+.head2 h2{font-size:clamp(24px,3vw,34px)}.head2 p{margin:0;color:var(--mut);font-size:14px}
+.lead{font-size:clamp(16px,1.5vw,17px);color:#ddd5c8;max-width:40em}
+/* hero */
+.hero{position:relative;height:min(calc(100svh - var(--hh)),760px);min-height:440px;overflow:hidden;background:#0c0a09}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:kb 14s ease-out both}
+@keyframes kb{from{transform:scale(1.06)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,10,9,.25),rgba(12,10,9,.05) 40%,rgba(12,10,9,.85))}
+.hero-in{position:absolute;z-index:1;left:0;right:0;bottom:0;padding-bottom:clamp(28px,5vw,64px)}
+.hero-in .wrap{display:flex;align-items:end;gap:clamp(18px,3vw,40px)}
+.hero .logo{width:clamp(52px,6vw,78px);flex:none;filter:drop-shadow(0 2px 12px rgba(0,0,0,.5))}
+.hero h1{font-size:clamp(26px,4.2vw,50px);line-height:1.4;margin-bottom:14px}
+.hero p{color:#e2d9cb;margin-bottom:22px;font-size:15px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:start}
+.intro blockquote{margin:0;font:500 clamp(22px,2.6vw,30px)/1.6 "Shippori Mincho B1",serif;color:var(--wood)}
+@media(max-width:760px){.intro{grid-template-columns:1fr}}
+/* page head */
+.phead{position:relative;height:clamp(200px,34vh,340px);overflow:hidden;display:flex;align-items:end;background:#0c0a09}
+.phead img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}
+.phead::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(20,18,16,.95))}
+.phead .wrap{position:relative;z-index:1;width:100%;padding-bottom:clamp(20px,3vw,36px)}
+.phead h1{font-size:clamp(30px,4.4vw,52px)}.phead p{margin:6px 0 0;color:#d8cfc2;font-size:14px}
+/* grids & cards */
+.grid{display:grid;gap:var(--g);grid-template-columns:repeat(var(--c,3),minmax(0,1fr))}
+.g4{--c:4}.g3{--c:3}.g-s{--c:3}
+@media(max-width:860px){.g4{--c:2}}
+@media(max-width:600px){.g3{--c:2}.g3>.wide{grid-column:span 2}.g3>.wide .ph{aspect-ratio:16/9}}
+.card{position:relative;display:flex;flex-direction:column;text-align:left;width:100%;background:var(--bg2);border-radius:var(--r);overflow:hidden;box-shadow:0 0 0 1px var(--line);cursor:pointer;transition:transform .45s var(--ease),box-shadow .45s var(--ease),opacity .3s;-webkit-tap-highlight-color:transparent}
+@media(hover:hover){.card:hover{transform:translateY(-4px);box-shadow:0 0 0 1px rgba(243,238,229,.2),0 18px 40px -18px rgba(0,0,0,.8)}.card:hover .ph img{transform:scale(1.04)}}
+.card:active{transform:scale(.985)}
+.card.src{opacity:0}
+.ph{aspect-ratio:4/3;overflow:hidden;background:#0c0a09;position:relative}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.glyph{display:grid;place-items:center;background:radial-gradient(120% 90% at 30% 20%,#3a3026,#1d1915 70%)}
+.glyph span{font:700 clamp(54px,8vw,92px)/1 "Shippori Mincho B1",serif;color:var(--wood);opacity:.92;writing-mode:vertical-rl;letter-spacing:.1em}
+.cb{padding:clamp(14px,1.8vw,20px) clamp(14px,1.8vw,22px) clamp(16px,2vw,22px);display:flex;flex-direction:column;gap:4px;flex:1}
+.cb .tag{font-size:12px;color:var(--mut)}
+.cb h3{font-size:clamp(16px,1.6vw,19px)}
+.cb p{margin:0;font-size:14px;color:var(--mut);line-height:1.7}
+.more{display:none}
+.card.sm{min-height:clamp(96px,12vw,128px);padding:clamp(12px,1.8vw,20px);justify-content:space-between;background:linear-gradient(160deg,#211d18,#191613)}
+.card.sm .k{font-size:clamp(11px,1.2vw,13px);color:var(--mut)}
+.card.sm .v{font:500 clamp(15px,2vw,22px)/1.35 "Shippori Mincho B1",serif}
+.card.sm::after{content:"";position:absolute;right:12px;top:12px;width:7px;height:7px;border-right:1.5px solid var(--mut);border-top:1.5px solid var(--mut);transform:rotate(45deg);opacity:.6}
+@media(max-width:600px){.card.sm{padding:12px 10px;border-radius:14px}.g-s{gap:10px}.g3,.g4{gap:12px}.cb p{display:none}}
+.addr{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:var(--g);padding:clamp(16px,2vw,24px);border-radius:var(--r);background:var(--bg2);box-shadow:0 0 0 1px var(--line)}
+.addr b{font:500 17px "Shippori Mincho B1",serif;display:block}.addr span{color:var(--mut);font-size:14px}
+.note{font-size:13px;color:var(--mut);margin-top:16px}
+.course{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.course .ph{aspect-ratio:auto;min-height:260px}
+.course .cb{padding:clamp(20px,3vw,40px);gap:10px;justify-content:center}
+.course .price{font:500 clamp(26px,3vw,36px) "Shippori Mincho B1",serif;color:var(--wood);white-space:nowrap}
+.course .price small{font:400 13px "Zen Kaku Gothic New";color:var(--mut);margin-left:6px}
+@media(max-width:700px){.course{grid-template-columns:1fr}.course .ph{aspect-ratio:16/10;min-height:0}.course .cb p{display:block}}
+.prose{max-width:42em}.prose h2{font-size:clamp(22px,3vw,32px);margin-bottom:20px}
+.rsv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--g)}
+.box{background:var(--bg2);border-radius:var(--r);box-shadow:0 0 0 1px var(--line);padding:clamp(20px,3vw,36px)}
+.box h2{font-size:clamp(20px,2.4vw,26px);margin-bottom:14px}
+@media(max-width:700px){.rsv{grid-template-columns:1fr}}
+/* footer */
+.ft{border-top:1px solid var(--line);padding:clamp(36px,5vw,56px) 0 calc(28px + env(safe-area-inset-bottom));font-size:14px;color:var(--mut)}
+.ft .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:start}
+.ft img{width:44px;opacity:.9}.ft nav,.ft .langs{display:flex;flex-wrap:wrap;gap:4px 18px}.ft a{text-decoration:none}.ft a:hover{color:var(--ink)}
+.ft .cp{grid-column:1/-1;font-size:12px}
+@media(max-width:700px){.ft .wrap{grid-template-columns:1fr}}
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}.rv.in{opacity:1;transform:none}
+/* overlay */
+.ov{position:fixed;inset:0;z-index:60;display:none}
+.ov.on{display:block}
+.bd{position:absolute;inset:0;background:rgba(8,7,6,.62);-webkit-backdrop-filter:blur(14px) saturate(.8);backdrop-filter:blur(14px) saturate(.8);opacity:0;transition:opacity .4s var(--ease)}
+.ov.show .bd{opacity:1}
+.stage{position:absolute;left:0;right:0;bottom:0;top:var(--hh);display:grid;place-items:center;padding:16px 16px calc(16px + env(safe-area-inset-bottom));pointer-events:none}
+.pn{pointer-events:auto;position:relative;width:min(720px,100%);max-height:calc(100dvh - var(--hh) - 32px - env(safe-area-inset-bottom));overflow:auto;overscroll-behavior:contain;background:var(--bg2);border-radius:22px;box-shadow:0 0 0 1px rgba(243,238,229,.14),0 40px 90px -20px rgba(0,0,0,.9);will-change:transform}
+.pn .m{position:relative;margin:0;aspect-ratio:3/2;background:#0c0a09}
+.pn .m img{width:100%;height:100%;object-fit:cover}
+.pn .m.glyph{aspect-ratio:16/9}
+.x{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;border-radius:50%;background:rgba(20,18,16,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 0 0 1px rgba(255,255,255,.18);display:grid;place-items:center;transition:background .2s,transform .2s}
+.x:hover{background:rgba(20,18,16,.8);transform:scale(1.06)}
+.x::before,.x::after{content:"";position:absolute;width:16px;height:1.6px;background:#fff;border-radius:2px;transform:rotate(45deg)}.x::after{transform:rotate(-45deg)}
+.pn .bdy{padding:clamp(20px,3vw,34px)}
+.pn.nomedia .bdy{padding-top:64px}
+.pn .tag{font-size:13px;color:var(--mut);margin-bottom:6px}
+.pn h3{font-size:clamp(22px,2.8vw,30px);margin-bottom:16px}
+.pn .txt{color:#ddd5c8}.pn .txt p:last-child{margin:0}
+.pn .act{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.pn .grab{display:none;position:absolute;left:50%;top:8px;width:40px;height:4px;margin-left:-20px;border-radius:4px;background:rgba(255,255,255,.35);z-index:3}
+.arw{position:absolute;top:calc(50% + var(--hh)/2);z-index:2;width:52px;height:52px;margin-top:-26px;border-radius:50%;background:rgba(243,238,229,.1);box-shadow:0 0 0 1px rgba(243,238,229,.18);display:grid;place-items:center;transition:background .2s,opacity .3s;opacity:0}
+.ov.show .arw{opacity:1}.arw:hover{background:rgba(243,238,229,.2)}
+.arw::before{content:"";width:11px;height:11px;border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:translateX(2px) rotate(45deg)}
+.arw.nx::before{transform:translateX(-2px) rotate(-135deg)}
+.arw.pv{left:max(16px,calc(50% - 440px))}.arw.nx{right:max(16px,calc(50% - 440px))}
+.arw:disabled{opacity:.25!important;cursor:default}
+.cnt{position:absolute;left:0;right:0;bottom:calc(10px + env(safe-area-inset-bottom));text-align:center;font-size:12px;color:var(--mut);pointer-events:none}
+@media(max-width:860px),(pointer:coarse){.arw{display:none}.pn .grab{display:block}}
+@media(max-width:600px){.stage{place-items:end center;padding:10px 10px calc(30px + env(safe-area-inset-bottom))}.pn{border-radius:20px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="hd">
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="人形町 すし風月 トップページ"><small>人形町</small><b>すし風月</b></a>
+  <nav class="nav" aria-label="メインメニュー">
+   <a href="#top" data-t="n1">トップ</a><a href="#menu" data-t="n2">メニュー</a><a href="#photos" data-t="n3">写真</a><a href="#reservation" data-t="n4">予約</a>
+  </nav>
+  <div class="hd-r">
+   <button class="lang" id="lang" aria-label="Switch language">EN</button>
+   <a class="cta rsvlink" href="https://omakase.in/ja/r/es997064" target="_blank" rel="noopener" data-t="book">予約する</a>
+   <button class="burger" id="burger" aria-label="メニュー" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button>
+  </div>
+ </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="モバイルメニュー">
+ <a href="#top" data-t="n1">トップ</a><a href="#menu" data-t="n2">メニュー</a><a href="#photos" data-t="n3">写真</a><a href="#reservation" data-t="n4">予約</a>
+</nav>
+
+<main>
+<!-- ===== TOP ===== -->
+<div class="view" data-view="top">
+ <section class="hero">
+  <img class="bg" src="img/counter-800.webp" srcset="img/counter-800.webp 800w, img/counter.webp 1600w" sizes="100vw" width="1600" height="1067" alt="白木のカウンターが柔らかな灯りに照らされた人形町 すし風月の店内" fetchpriority="high">
+  <div class="hero-in"><div class="wrap">
+   <img class="logo" src="img/logo.png" width="140" height="320" alt="人形町 すし風月 ロゴ">
+   <div>
+    <h1 data-t="h1">一貫に宿る静かな情熱。<br>心をほどく、人形町の鮨時間。</h1>
+    <p data-t="hsub">人形町 すし風月(かき)｜おまかせコース 39,600円（別途サービス料10%）</p>
+    <div class="btns"><a class="cta rsvlink" href="https://omakase.in/ja/r/es997064" target="_blank" rel="noopener" data-t="book">予約する</a><a class="cta ghost" href="#menu" data-t="seemenu">メニューを見る</a></div>
+   </div>
+  </div></div>
+ </section>
+
+ <section class="band"><div class="wrap intro">
+  <blockquote class="rv" data-t="quote">「素材の声を聞き、<br>まっすぐに向き合う」。</blockquote>
+  <div class="rv lead" data-t="intro"><p>香港で長年にわたりミシュラン三つ星を獲得し、世界の美食家を魅了してきた鮨職人・柿沼利治。その経験と哲学のすべてが「人形町 すし風月」に注がれています。</p><p>赤酢と米酢を独自に合わせ人肌に保たれたシャリは、口に含むとそっとほどけ、選び抜いたネタと一体となって輝きを放ちます。柔らかな灯りと静かな空気に包まれながら、世界が評価した技が生み出す、心ほどける鮨の余韻をお楽しみください。</p></div>
+ </div></section>
+
+ <section class="band" aria-labelledby="s-kd"><div class="wrap">
+  <div class="head2 rv"><h2 id="s-kd" data-t="kd">こだわり</h2><p data-t="tap">カードをタップして詳しく</p></div>
+  <div class="grid g4" data-group="kd">
+   <article class="card rv" tabindex="0" role="button" data-href="#menu" data-hl="seemenu">
+    <div class="ph glyph"><span>柿沼</span></div>
+    <div class="cb"><span class="tag" data-t="k1t">店主</span><h3 data-t="k1h">鮨職人 柿沼利治</h3><p data-t="k1p">香港でミシュラン三つ星を獲得し続けた技と哲学。</p></div>
+    <div class="more" data-t="k1m"><p>香港で長年にわたりミシュラン三つ星を獲得し、世界の美食家を魅了してきた鮨職人・柿沼利治。その経験と哲学のすべてが「人形町 すし風月」に注がれています。</p><p>店主・柿沼が大切にするのは、「一瞬の完成」のために逆算された仕事。</p></div>
+   </article>
+   <article class="card rv" tabindex="0" role="button" data-href="#menu" data-hl="seemenu">
+    <div class="ph glyph"><span>舎利</span></div>
+    <div class="cb"><span class="tag" data-t="k2t">シャリ</span><h3 data-t="k2h">赤酢と米酢、人肌のシャリ</h3><p data-t="k2p">口に含むとそっとほどける、独自の配合。</p></div>
+    <div class="more" data-t="k2m"><p>赤酢と米酢を独自に合わせ人肌に保たれたシャリは、口に含むとそっとほどけ、選び抜いたネタと一体となって輝きを放ちます。</p><p>シャリの温度管理、酢の配合、ネタの状態の見極め──すべては、口の中で最良の調和を迎えるための積み重ねです。</p></div>
+   </article>
+   <article class="card rv" tabindex="0" role="button" data-href="#menu" data-hl="seemenu">
+    <div class="ph glyph"><span>江戸前</span></div>
+    <div class="cb"><span class="tag" data-t="k3t">仕事</span><h3 data-t="k3h">締め・寝かせ・火入れ</h3><p data-t="k3p">豊洲で厳選した旬の魚介に、江戸前の技を。</p></div>
+    <div class="more" data-t="k3m"><p>豊洲で厳選した旬の魚介に、締め・寝かせ・火入れといった江戸前の技を丁寧に施し、素材の力を最大限に引き出します。</p><p>技と遊び心が織りなす、新たな江戸前鮨の表現。</p></div>
+   </article>
+   <article class="card rv" tabindex="0" role="button" data-href="#menu" data-hl="seemenu">
+    <div class="ph glyph"><span>一期一会</span></div>
+    <div class="cb"><span class="tag" data-t="k4t">おまかせコース</span><h3 data-t="k4h">その日最良の献立</h3><p data-t="k4p">39,600円（別途サービス料10%）</p></div>
+    <div class="more" data-t="k4m"><p>その日最良の食材を厳選し、料理人が最も美しい流れに仕立てる特別な献立です。内容は仕入れや熟成の進み具合によって変わり、まさに“一期一会”の味わいをご体験いただけます。</p><p>おまかせコース：39,600円（別途サービス料10%）</p><p>価格は、仕入れ状況により変化する場合がございます。コース料金の詳細は、予約サイトにてご確認ください。</p></div>
+   </article>
+  </div>
+ </div></section>
+
+ <section class="band" aria-labelledby="s-sp"><div class="wrap">
+  <div class="head2 rv"><h2 id="s-sp" data-t="sp">空間</h2><p><a href="#photos" data-t="allph">写真をすべて見る</a></p></div>
+  <div class="grid g3" data-group="sp">
+   <article class="card wide rv" tabindex="0" role="button" data-href="#photos" data-hl="allph">
+    <div class="ph"><img src="img/counter-800.webp" srcset="img/counter-800.webp 800w, img/counter.webp 1600w" sizes="(max-width:600px) 100vw, 33vw" width="1600" height="1067" loading="lazy" alt="白木の一枚板カウンターと8席の椅子が並ぶ店内"></div>
+    <div class="cb"><span class="tag" data-t="in">内観</span><h3 data-t="p1h">白木のカウンター</h3><p data-t="p1p">柔らかな灯りと静かな空気に包まれて。</p></div>
+    <div class="more" data-t="p1m"><p>白木の香りがやわらかく漂う空間で、四季の移ろいとともに表情を変える鮨を、ゆったりとご堪能ください。</p><p>席数：8席　貸切：可</p></div>
+   </article>
+   <article class="card rv" tabindex="0" role="button" data-href="#photos" data-hl="allph">
+    <div class="ph"><img src="img/lantern-800.webp" srcset="img/lantern-800.webp 800w, img/lantern.webp 1200w" sizes="(max-width:600px) 50vw, 33vw" width="1200" height="800" loading="lazy" alt="「人形町 すし風月」と書かれた入口の行灯"></div>
+    <div class="cb"><span class="tag" data-t="ex">外観</span><h3 data-t="p2h">入口の行灯</h3><p data-t="p2p">人形町駅より徒歩数分。</p></div>
+    <div class="more" data-t="p2m"><p>住所：東京都中央区日本橋人形町 2-5-1</p><p>アクセス：人形町駅より徒歩数分</p><p>ご予約当日は住所のお間違いのないよう、お気をつけてお越しくださいませ。</p></div>
+   </article>
+   <article class="card rv" tabindex="0" role="button" data-href="#photos" data-hl="allph">
+    <div class="ph"><img src="img/maple-800.webp" srcset="img/maple-800.webp 800w, img/maple.webp 1200w" sizes="(max-width:600px) 50vw, 33vw" width="1200" height="800" loading="lazy" alt="白木に紅葉の意匠が施されたしつらえ"></div>
+    <div class="cb"><span class="tag" data-t="in">内観</span><h3 data-t="p3h">白木と紅葉</h3><p data-t="p3p">四季の移ろいとともに。</p></div>
+    <div class="more" data-t="p3m"><p>白木の香りがやわらかく漂う空間で、四季の移ろいとともに表情を変える鮨を、ゆったりとご堪能ください。</p></div>
+   </article>
+  </div>
+ </div></section>
+
+ <section class="band" id="info" aria-labelledby="s-if"><div class="wrap">
+  <div class="head2 rv"><h2 id="s-if" data-t="info">店舗情報</h2><p data-t="infos">人形町 すし風月(Ningyocho Sushi Kaki)</p></div>
+  <div class="grid g-s" data-group="if">
+   <article class="card sm rv" tabindex="0" role="button" data-href="RSV" data-hl="book"><span class="k" data-t="i1k">営業時間</span><span class="v" data-t="i1v">二部制</span><div class="more"><p data-t="i1m">17:00～／19:30～（二部制）</p></div></article>
+   <article class="card sm rv" tabindex="0" role="button" data-href="RSV" data-hl="book"><span class="k" data-t="i2k">定休日</span><span class="v" data-t="i2v">日曜日</span><div class="more"><p data-t="i2m">日曜日<br>※ 臨時営業または臨時休業となる場合がございます。</p></div></article>
+   <article class="card sm rv" tabindex="0" role="button" data-href="RSV" data-hl="book"><span class="k" data-t="i3k">席数</span><span class="v" data-t="i3v">8席</span><div class="more"><p data-t="i3m">8席</p></div></article>
+   <article class="card sm rv" tabindex="0" role="button" data-href="RSV" data-hl="book"><span class="k" data-t="i4k">おまかせ</span><span class="v">¥39,600</span><div class="more"><p data-t="i4m">おまかせコース：39,600円（別途サービス料10%）<br>価格は、仕入れ状況により変化する場合がございます。コース料金の詳細は、予約サイトにてご確認ください。</p></div></article>
+   <article class="card sm rv" tabindex="0" role="button" data-href="RSV" data-hl="book"><span class="k" data-t="i5k">貸切</span><span class="v" data-t="ok">可</span><div class="more"><p data-t="i5m">貸切：可</p></div></article>
+   <article class="card sm rv" tabindex="0" role="button" data-href="MAP" data-hl="map"><span class="k" data-t="i6k">アクセス</span><span class="v" data-t="i6v">人形町駅 徒歩数分</span><div class="more"><p data-t="i6m">東京都中央区日本橋人形町 2-5-1<br>人形町駅より徒歩数分</p></div></article>
+   <article class="card sm rv" tabindex="0" role="button" data-href="RSV" data-hl="book"><span class="k" data-t="i7k">クレジットカード</span><span class="v" data-t="ok">可</span><div class="more"><p data-t="i7m">可（VISA、Master、JCB、AMEX、Diners）</p></div></article>
+   <article class="card sm rv" tabindex="0" role="button" data-href="RSV" data-hl="book"><span class="k" data-t="i8k">電子マネー</span><span class="v" data-t="ng">不可</span><div class="more"><p data-t="i8m">電子マネー：不可</p></div></article>
+   <article class="card sm rv" tabindex="0" role="button" data-href="RSV" data-hl="book"><span class="k" data-t="i9k">ドレスコード</span><span class="v" data-t="i9v">スマートカジュアル</span><div class="more"><p data-t="i9m">スマートカジュアル</p></div></article>
+  </div>
+  <div class="addr rv"><div><b data-t="adr">東京都中央区日本橋人形町 2-5-1</b><span data-t="acc">人形町駅より徒歩数分</span></div><div class="btns"><a class="cta ghost maplink" href="#" target="_blank" rel="noopener" data-t="map">地図を開く</a><a class="cta rsvlink" href="https://omakase.in/ja/r/es997064" target="_blank" rel="noopener" data-t="book">予約する</a></div></div>
+ </div></section>
+</div>
+
+<!-- ===== MENU ===== -->
+<div class="view" data-view="menu">
+ <section class="phead"><img src="img/maple-800.webp" srcset="img/maple-800.webp 800w, img/maple.webp 1200w" sizes="100vw" width="1200" height="800" alt="" aria-hidden="true"><div class="wrap"><h1 data-t="n2">メニュー</h1><p data-t="mlead">人形町 すし風月(かき)の料理へのこだわりについてご紹介します</p></div></section>
+ <section class="band"><div class="wrap prose rv">
+  <h2 data-t="mh">技と遊び心が織りなす、<br>新たな江戸前鮨の表現。</h2>
+  <div class="lead" data-t="mtx"><p>店主・柿沼が大切にするのは、「一瞬の完成」のために逆算された仕事。<br>シャリの温度管理、酢の配合、ネタの状態の見極め──すべては、口の中で最良の調和を迎えるための積み重ねです。</p><p>豊洲で厳選した旬の魚介に、締め・寝かせ・火入れといった江戸前の技を丁寧に施し、素材の力を最大限に引き出します。<br>白木の香りがやわらかく漂う空間で、四季の移ろいとともに表情を変える鮨を、ゆったりとご堪能ください。</p></div>
+ </div></section>
+ <section class="band"><div class="wrap">
+  <div class="head2 rv"><h2 data-t="course">コース</h2></div>
+  <div data-group="mc">
+   <article class="card course rv" tabindex="0" role="button" data-href="RSV" data-hl="book">
+    <div class="ph"><img src="img/counter-800.webp" srcset="img/counter-800.webp 800w, img/counter.webp 1600w" sizes="(max-width:700px) 100vw, 55vw" width="1600" height="1067" loading="lazy" alt="おまかせコースをいただく白木のカウンター"></div>
+    <div class="cb"><span class="tag" data-t="course">コース</span><h3 data-t="k4t">おまかせコース</h3><div class="price">39,600<span data-t="yen">円</span><small data-t="svc">別途サービス料10%</small></div><p data-t="ctx">その日最良の食材を厳選し、料理人が最も美しい流れに仕立てる特別な献立です。</p></div>
+    <div class="more" data-t="k4m"><p>その日最良の食材を厳選し、料理人が最も美しい流れに仕立てる特別な献立です。内容は仕入れや熟成の進み具合によって変わり、まさに“一期一会”の味わいをご体験いただけます。</p><p>おまかせコース：39,600円（別途サービス料10%）</p><p>価格は、仕入れ状況により変化する場合がございます。コース料金の詳細は、予約サイトにてご確認ください。</p></div>
+   </article>
+  </div>
+  <p class="note" data-t="pnote">価格は、仕入れ状況により変化する場合がございます。コース料金の詳細は、予約サイトにてご確認ください。</p>
+  <div class="btns" style="margin-top:18px"><a class="cta rsvlink" href="https://omakase.in/ja/r/es997064" target="_blank" rel="noopener" data-t="tosite">予約サイトへ</a><a class="cta ghost" href="#top" data-t="back">トップページへ</a></div>
+ </div></section>
+</div>
+
+<!-- ===== PHOTOS ===== -->
+<div class="view" data-view="photos">
+ <section class="phead"><img src="img/lantern-800.webp" srcset="img/lantern-800.webp 800w, img/lantern.webp 1200w" sizes="100vw" width="1200" height="800" alt="" aria-hidden="true"><div class="wrap"><h1 data-t="n3">写真</h1><p data-t="plead">人形町 すし風月(かき)の店内をご紹介します</p></div></section>
+ <section class="band"><div class="wrap">
+  <div class="grid g3" data-group="ph">
+   <article class="card wide rv" tabindex="0" role="button"><div class="ph"><img src="img/counter-800.webp" srcset="img/counter-800.webp 800w, img/counter.webp 1600w" sizes="(max-width:600px) 100vw, 33vw" width="1600" height="1067" loading="lazy" alt="白木のカウンター席が並ぶ店内"></div><div class="cb"><span class="tag" data-t="in">内観</span><h3 data-t="p1h">白木のカウンター</h3></div><div class="more" data-t="p1m"><p>白木の香りがやわらかく漂う空間で、四季の移ろいとともに表情を変える鮨を、ゆったりとご堪能ください。</p><p>席数：8席　貸切：可</p></div></article>
+   <article class="card rv" tabindex="0" role="button"><div class="ph"><img src="img/lantern-800.webp" srcset="img/lantern-800.webp 800w, img/lantern.webp 1200w" sizes="(max-width:600px) 50vw, 33vw" width="1200" height="800" loading="lazy" alt="入口に掲げられた店名の行灯"></div><div class="cb"><span class="tag" data-t="ex">外観</span><h3 data-t="p2h">入口の行灯</h3></div><div class="more" data-t="p2m"><p>住所：東京都中央区日本橋人形町 2-5-1</p><p>アクセス：人形町駅より徒歩数分</p><p>ご予約当日は住所のお間違いのないよう、お気をつけてお越しくださいませ。</p></div></article>
+   <article class="card rv" tabindex="0" role="button"><div class="ph"><img src="img/maple-800.webp" srcset="img/maple-800.webp 800w, img/maple.webp 1200w" sizes="(max-width:600px) 50vw, 33vw" width="1200" height="800" loading="lazy" alt="白木に浮かぶ紅葉の意匠"></div><div class="cb"><span class="tag" data-t="in">内観</span><h3 data-t="p3h">白木と紅葉</h3></div><div class="more" data-t="p3m"><p>白木の香りがやわらかく漂う空間で、四季の移ろいとともに表情を変える鮨を、ゆったりとご堪能ください。</p></div></article>
+  </div>
+  <p class="note" data-t="phnote">※掲載写真はWebサイト公開時のものです。外観・内装・メニュー等は予告なく変更となる場合がございます。</p>
+ </div></section>
+</div>
+
+<!-- ===== RESERVATION ===== -->
+<div class="view" data-view="reservation">
+ <section class="phead"><img src="img/counter-800.webp" srcset="img/counter-800.webp 800w, img/counter.webp 1600w" sizes="100vw" width="1600" height="1067" alt="" aria-hidden="true"><div class="wrap"><h1 data-t="n4">予約</h1><p data-t="rlead">人形町 すし風月(かき)へのご予約はこちらからどうぞ。</p></div></section>
+ <section class="band"><div class="wrap rsv">
+  <div class="box rv"><h2 data-t="how">ご予約方法</h2><p class="lead" data-t="howt">当店では、ご予約をオンラインにて受け付けております。<br>以下より、ご予約にお進みください。</p><a class="cta rsvlink" href="https://omakase.in/ja/r/es997064" target="_blank" rel="noopener" data-t="book">予約する</a><p class="note" data-t="ext">外部の予約サイト（OMAKASE）が開きます。</p></div>
+  <div class="box rv"><h2 data-t="acch">アクセス</h2><p class="lead" data-t="acct">ご予約当日は住所のお間違いのないよう、<br>お気をつけてお越しくださいませ。</p><p data-t="acca">住所：東京都中央区日本橋人形町 2-5-1<br>アクセス方法：人形町駅より徒歩数分</p><a class="cta ghost maplink" href="#" target="_blank" rel="noopener" data-t="map">地図を開く</a></div>
+ </div></section>
+ <section class="band"><div class="wrap"><div class="btns"><a class="cta ghost" href="#top" data-t="back">トップページへ</a><a class="cta ghost" href="#menu" data-t="seemenu">メニューを見る</a></div></div></section>
+</div>
+</main>
+
+<footer class="ft"><div class="wrap">
+ <img src="img/logo.png" width="140" height="320" alt="人形町 すし風月" loading="lazy">
+ <div>
+  <nav aria-label="フッターメニュー"><a href="#top" data-t="n1">トップ</a><a href="#menu" data-t="n2">メニュー</a><a href="#photos" data-t="n3">写真</a><a href="#reservation" data-t="n4">予約</a><a href="#info" data-t="info">店舗情報</a></nav>
+  <p style="margin:14px 0 0" data-t="fadr">東京都中央区日本橋人形町 2-5-1　人形町駅より徒歩数分</p>
+ </div>
+ <div class="langs" aria-label="Languages"><a href="https://ningyocho-sushi-kaki.com/cs" lang="zh-Hans" target="_blank" rel="noopener">简体中文</a><a href="https://ningyocho-sushi-kaki.com/ct" lang="zh-Hant" target="_blank" rel="noopener">繁体中文</a><a href="https://ningyocho-sushi-kaki.com/kr" lang="ko" target="_blank" rel="noopener">한국어</a></div>
+ <p class="cp">© 人形町 すし風月 All rights reserved.</p>
+</div></footer>
+
+<div class="ov" id="ov" aria-hidden="true">
+ <div class="bd" id="bd"></div>
+ <button class="arw pv" id="pv" aria-label="前のカード"></button>
+ <div class="stage" id="stage"><article class="pn" id="pn" role="dialog" aria-modal="true" aria-labelledby="pnh" tabindex="-1"></article></div>
+ <button class="arw nx" id="nx" aria-label="次のカード"></button>
+ <div class="cnt" id="cnt"></div>
+</div>
+
+<script>
+{
+const RSV={ja:'https://omakase.in/ja/r/es997064',en:'https://omakaseje.com/restaurants/cv127994/?cv_source=officialhp_8&utm_campaign=default&utm_medium=referral&utm_source=officialhp_8'};
+const MAP='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('東京都中央区日本橋人形町2-5-1');
+const EN={n1:'Top',n2:'Menu',n3:'Photos',n4:'Reservation',book:'Reserve',seemenu:'See our menu',allph:'View all photos',map:'Open map',tap:'Tap a card for details',back:'Back to top page',tosite:'Go to reservation site',
+h1:'A quiet passion dwelling in every piece.<br>A relaxing sushi experience in Ningyocho that unwinds the heart.',hsub:'Ningyocho Sushi Kaki｜Omakase Course 39,600 JPY (plus 10% service charge)',
+quote:'“Listen to the voice of the ingredients and face them directly.”',
+intro:'<p>Sushi master Yoshiharu Kakinuma captivated the world\'s gourmands for many years, earning three Michelin stars in Hong Kong. All of his experience and philosophy is now poured into "Ningyocho Sushi Kaki."</p><p>The shari (sushi rice), kept at body temperature with a unique blend of red and rice vinegars, gently dissolves in the mouth, uniting with the carefully selected neta (topping) to release a brilliant flavor. Enveloped in soft light and a tranquil atmosphere, please enjoy the heart-unwinding afterglow of sushi born from a craft lauded by the world.</p>',
+kd:'Our Craft',k1t:'Chef',k1h:'Sushi master Yoshiharu Kakinuma',k1p:'Craft that earned three Michelin stars in Hong Kong.',
+k1m:'<p>Sushi master Yoshiharu Kakinuma captivated the world\'s gourmands for many years, earning three Michelin stars in Hong Kong. All of his experience and philosophy is now poured into "Ningyocho Sushi Kaki."</p><p>What Chef Kakinuma treasures is the work that is reverse-engineered for the "moment of perfection."</p>',
+k2t:'Shari',k2h:'Red & rice vinegars, at body temperature',k2p:'A unique blend that gently dissolves in the mouth.',
+k2m:'<p>The shari (sushi rice), kept at body temperature with a unique blend of red and rice vinegars, gently dissolves in the mouth, uniting with the carefully selected neta to release a brilliant flavor.</p><p>Temperature control of the shari, the vinegar blend, assessing the condition of the neta—everything is an accumulation of steps to achieve the finest harmony in the mouth.</p>',
+k3t:'Technique',k3h:'Curing, aging, heating',k3p:'Edomae techniques for seasonal seafood from Toyosu.',
+k3m:'<p>We meticulously apply Edomae techniques such as curing (shime), aging (nekase), and heating (hiire) to seasonal seafood carefully selected at Toyosu Market, drawing out the maximum potential of the ingredients.</p><p>A new expression of Edomae sushi, woven from skill and playfulness.</p>',
+k4t:'Omakase Course',k4h:'The finest of the day',k4p:'39,600 JPY (plus 10% service charge)',
+k4m:'<p>A special menu where the chef selects the finest ingredients of the day and composes them into the most beautiful flow. The contents change based on the day\'s catch and the progression of aging, allowing you to experience a truly "once-in-a-lifetime" (ichigo ichie) flavor.</p><p>Omakase Course: 39,600 JPY (plus 10% service charge)</p><p>Prices may vary depending on market availability. Please check the reservation site for detailed course fees.</p>',
+sp:'The Space',in:'Interior',ex:'Exterior',p1h:'The white-wood counter',p1p:'Enveloped in soft light and a tranquil atmosphere.',p1m:'<p>In a space filled with the soft aroma of white wood, please savor the leisurely experience of sushi that changes its expression with the passing seasons.</p><p>Total seats: 8　Private booking: Available</p>',
+p2h:'The entrance lantern',p2p:'A few minutes walk from Ningyocho Station.',p2m:'<p>Address: 2-5-1 Nihonbashi Ningyocho, Chuo-ku, Tokyo</p><p>Access: A few minutes walk from Ningyocho Station</p><p>On the day of your reservation, please take care to come to the correct address.</p>',
+p3h:'White wood and maple',p3p:'Changing with the seasons.',p3m:'<p>In a space filled with the soft aroma of white wood, please savor the leisurely experience of sushi that changes its expression with the passing seasons.</p>',
+info:'Restaurant Information',infos:'Ningyocho Sushi Kaki',i1k:'Business Hours',i1v:'Two seatings',i1m:'5:00 PM – / 7:30 PM – (Two-seating system)',i2k:'Closed',i2v:'Sundays',i2m:'Sundays<br>*Restaurant may be temporarily open or closed on irregular days.',i3k:'Seats',i3v:'8 seats',i3m:'8 Seats',i4k:'Omakase',i4m:'Omakase Course: 39,600 JPY (plus 10% service charge)<br>Prices may vary depending on market availability. Please check the reservation site for detailed course fees.',i5k:'Private Booking',ok:'Available',i5m:'Private booking: Available',i6k:'Access',i6v:'Ningyocho Sta. few min.',i6m:'2-5-1 Nihonbashi Ningyocho, Chuo-ku, Tokyo<br>A few minutes walk from Ningyocho Station',i7k:'Credit Cards',i7m:'Accepted (VISA, Master, JCB, AMEX, Diners)',i8k:'E-Money',ng:'Not accepted',i8m:'E-Money: Not accepted',i9k:'Dress Code',i9v:'Smart casual',i9m:'Smart Casual',
+adr:'2-5-1 Nihonbashi Ningyocho, Chuo-ku, Tokyo',acc:'A few minutes walk from Ningyocho Station',
+mlead:'Let us introduce our commitment to the cuisine at Ningyocho Sushi Kaki.',mh:'A new expression of Edomae sushi, woven from skill and playfulness.',
+mtx:'<p>What Chef Kakinuma treasures is the work that is reverse-engineered for the "moment of perfection." Temperature control of the shari, the vinegar blend, assessing the condition of the neta—everything is an accumulation of steps to achieve the finest harmony in the mouth.</p><p>We meticulously apply Edomae techniques such as curing (shime), aging (nekase), and heating (hiire) to seasonal seafood carefully selected at Toyosu Market, drawing out the maximum potential of the ingredients. In a space filled with the soft aroma of white wood, please savor the leisurely experience of sushi that changes its expression with the passing seasons.</p>',
+course:'Course',yen:' JPY',svc:'plus 10% service charge',ctx:'A special menu where the chef selects the finest ingredients of the day and composes them into the most beautiful flow.',pnote:'Prices may vary depending on market availability. Please check the reservation site for detailed course fees.',
+plead:'Here are photos introducing the interior of Ningyocho Sushi Kaki.',phnote:'*All photos were taken at the time of website publication. Appearance, interior, and menu items are subject to change without notice.',
+rlead:'Please make your reservation for Ningyocho Sushi Kaki here.',how:'How to Reserve',howt:'We accept reservations online.<br>Please proceed to make a reservation below.',ext:'Opens the external reservation site (OMAKASE).',acch:'Access',acct:'On the day of your reservation,<br>please take care to come to the correct address.',acca:'Address: 2-5-1 Nihonbashi Ningyocho, Chuo-ku, Tokyo<br>Access: A few minutes walk from Ningyocho Station',fadr:'2-5-1 Nihonbashi Ningyocho, Chuo-ku, Tokyo　A few minutes walk from Ningyocho Station'};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const root=document.documentElement,hd=$('.hd');
+let lang='ja';try{lang=localStorage.getItem('fg-lang')||'ja'}catch(e){}
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* header height -> --hh */
+const setHH=()=>root.style.setProperty('--hh',hd.offsetHeight+'px');
+const hro=new ResizeObserver(setHH);hro.observe(hd);setHH();
+
+/* language */
+function applyLang(){
+ root.lang=lang;$('#lang').textContent=lang==='ja'?'EN':'日本語';
+ $$('[data-t]').forEach(el=>{if(el.dataset.ja===undefined)el.dataset.ja=el.innerHTML;const k=el.dataset.t;el.innerHTML=lang==='en'&&EN[k]?EN[k]:el.dataset.ja});
+ $$('.rsvlink').forEach(a=>a.href=RSV[lang]);$$('.maplink').forEach(a=>a.href=MAP);
+ document.title=lang==='en'?'[Official] Ningyocho Sushi Kaki | Sushi Restaurant in Ningyocho, Tokyo':'【公式】人形町 すし風月(かき) | 東京・人形町の寿司店';
+}
+$('#lang').addEventListener('click',()=>{lang=lang==='ja'?'en':'ja';try{localStorage.setItem('fg-lang',lang)}catch(e){}applyLang()});
+applyLang();
+
+/* mobile nav */
+const bg=$('#burger'),mn=$('#mnav');
+const setMenu=o=>{bg.setAttribute('aria-expanded',o);mn.classList.toggle('on',o)};
+bg.addEventListener('click',()=>setMenu(bg.getAttribute('aria-expanded')!=='true'));
+
+/* views (hash routing) */
+const VIEWS=['top','menu','photos','reservation'];
+function route(){
+ let h=location.hash.slice(1),anchor=null;
+ if(!VIEWS.includes(h)){anchor=h&&document.getElementById(h)?h:null;h=anchor?(document.getElementById(anchor).closest('.view')?.dataset.view||'top'):'top'}
+ const cur=$('.view.on');
+ if(!cur||cur.dataset.view!==h){$$('.view').forEach(v=>v.classList.toggle('on',v.dataset.view===h));window.scrollTo({top:0,behavior:'instant'});observeRv()}
+ if(anchor)requestAnimationFrame(()=>document.getElementById(anchor).scrollIntoView({behavior:RM?'auto':'smooth'}));
+ $$('.nav a,.mnav a').forEach(a=>{if(a.getAttribute('href')==='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ setMenu(false);
+}
+addEventListener('hashchange',()=>{if(ov.classList.contains('on'))closeCard(true);route()});
+
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px',threshold:.08});
+function observeRv(){$$('.view.on .rv:not(.in)').forEach((el,i)=>{el.style.transitionDelay=(el.closest('.grid')?(i%4)*60:0)+'ms';io.observe(el)})}
+route();
+
+/* ===== card overlay ===== */
+const ov=$('#ov'),pn=$('#pn'),bd=$('#bd'),pv=$('#pv'),nx=$('#nx'),cnt=$('#cnt');
+let list=[],idx=0,src=null,lastFocus=null,busy=false;
+const EZ='cubic-bezier(.2,.8,.2,1)';
+function render(){
+ const c=list[idx],img=c.querySelector('.ph img'),gl=c.querySelector('.ph.glyph span');
+ const tag=c.querySelector('.tag,.k'),h=c.querySelector('h3,.v'),more=c.querySelector('.more');
+ const href=c.dataset.href==='RSV'?RSV[lang]:c.dataset.href==='MAP'?MAP:c.dataset.href;
+ const ext=/^https?:/.test(href||'');
+ const hl=c.dataset.hl?(lang==='en'&&EN[c.dataset.hl]?EN[c.dataset.hl]:document.querySelector('[data-t="'+c.dataset.hl+'"]')?.innerHTML):'';
+ const x='<button class="x" id="x" aria-label="'+(lang==='en'?'Close':'閉じる')+'"></button>';
+ let media='';
+ if(img)media='<figure class="m"><img src="'+(img.currentSrc||img.src)+'" alt="'+img.alt+'">'+x+'</figure>';
+ else if(gl)media='<figure class="m glyph"><span>'+gl.textContent+'</span>'+x+'</figure>';
+ pn.classList.toggle('nomedia',!media);
+ pn.innerHTML='<span class="grab" aria-hidden="true"></span>'+(media||x)+'<div class="bdy">'+(tag&&h&&tag!==h?'<div class="tag">'+tag.innerHTML+'</div>':'')+'<h3 id="pnh">'+(h?h.innerHTML:'')+'</h3><div class="txt">'+(more?more.innerHTML:'')+'</div>'+
+  (href?'<div class="act"><a class="cta'+(c.dataset.hl==='book'?'':' ghost')+'" href="'+href+'"'+(ext?' target="_blank" rel="noopener"':'')+' data-go>'+(hl||'詳細を見る')+'</a>'+(c.dataset.hl!=='book'?'<a class="cta" href="'+RSV[lang]+'" target="_blank" rel="noopener">'+(lang==='en'?EN.book:'予約する')+'</a>':'')+'</div>':'<div class="act"><a class="cta" href="'+RSV[lang]+'" target="_blank" rel="noopener">'+(lang==='en'?EN.book:'予約する')+'</a></div>')+'</div>';
+ pn.scrollTop=0;
+ $('#x').addEventListener('click',()=>closeCard());
+ pn.querySelector('[data-go]')?.addEventListener('click',e=>{if(!ext)closeCard(true)});
+ pv.disabled=idx===0;nx.disabled=idx===list.length-1;
+ cnt.textContent=list.length>1?(idx+1)+' / '+list.length:'';
+ pv.style.visibility=nx.style.visibility=list.length>1?'visible':'hidden';
+}
+function flipFrom(el){
+ const r=el.getBoundingClientRect(),p=pn.getBoundingClientRect();
+ if(!r.width||r.bottom<0||r.top>innerHeight)return null;
+ const s=Math.max(.2,r.width/p.width);
+ return `translate(${r.left+r.width/2-(p.left+p.width/2)}px,${r.top+r.height/2-(p.top+p.height/2)}px) scale(${s})`;
+}
+function openCard(card){
+ if(busy)return;
+ const g=card.closest('[data-group]');list=g?[...g.querySelectorAll('.card')]:[card];idx=list.indexOf(card);src=card;lastFocus=card;
+ root.style.overflow='hidden';
+ ov.classList.add('on');ov.setAttribute('aria-hidden','false');render();
+ requestAnimationFrame(()=>ov.classList.add('show'));
+ card.classList.add('src');
+ const from=flipFrom(card);
+ if(!RM)pn.animate(from?[{transform:from,opacity:.4,borderRadius:'18px'},{transform:'none',opacity:1}]:[{transform:'scale(.94)',opacity:0},{transform:'none',opacity:1}],{duration:520,easing:EZ});
+ pn.focus({preventScroll:true});
+}
+function closeCard(instant){
+ if(!ov.classList.contains('on'))return;
+ const target=list[idx];
+ const done=()=>{ov.classList.remove('on','show');ov.setAttribute('aria-hidden','true');root.style.overflow='';list.forEach(c=>c.classList.remove('src'));pn.style.transform='';pn.innerHTML='';busy=false;if(!instant)(target||lastFocus)?.focus({preventScroll:true})};
+ if(instant||RM){done();return}
+ busy=true;ov.classList.remove('show');
+ list.forEach(c=>c.classList.toggle('src',c===target));
+ const cur=pn.style.transform||'none';pn.style.transform='';
+ const to=flipFrom(target);
+ const a=pn.animate([{transform:cur,opacity:1},to?{transform:to,opacity:.3}:{transform:cur+' translateY(40px) scale(.96)',opacity:0}],{duration:to?420:300,easing:EZ,fill:'forwards'});
+ a.onfinish=()=>{a.cancel();done()};
+}
+function go(d){
+ const n=idx+d;if(n<0||n>=list.length||busy)return;
+ busy=true;
+ const out=pn.animate([{transform:pn.style.transform||'none',opacity:1},{transform:`translateX(${-d*80}px)`,opacity:0}],{duration:RM?0:180,easing:'ease-in',fill:'forwards'});
+ out.onfinish=()=>{list[idx].classList.remove('src');idx=n;list[idx].classList.add('src');pn.style.transform='';out.cancel();render();
+  const inn=pn.animate([{transform:`translateX(${d*80}px)`,opacity:0},{transform:'none',opacity:1}],{duration:RM?0:320,easing:EZ});inn.onfinish=()=>busy=false};
+}
+document.addEventListener('click',e=>{const c=e.target.closest('.card');if(c&&!e.target.closest('a'))openCard(c)});
+document.addEventListener('keydown',e=>{
+ const c=e.target.closest?.('.card');
+ if(c&&!ov.classList.contains('on')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openCard(c);return}
+ if(!ov.classList.contains('on'))return;
+ if(e.key==='Escape')closeCard();else if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1);
+ else if(e.key==='Tab'){const f=[...pn.querySelectorAll('a,button')];if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+});
+bd.addEventListener('click',()=>closeCard());
+$('#stage').addEventListener('click',e=>{if(e.target.id==='stage')closeCard()});
+pv.addEventListener('click',()=>go(-1));nx.addEventListener('click',()=>go(1));
+
+/* touch: swipe left/right to switch, swipe down to close (only when scrolled to top) */
+let t0=null;
+pn.addEventListener('touchstart',e=>{if(busy||e.touches.length>1)return;const t=e.touches[0];t0={x:t.clientX,y:t.clientY,ax:null,top:pn.scrollTop<=0,dx:0,dy:0,t:Date.now()}},{passive:true});
+pn.addEventListener('touchmove',e=>{
+ if(!t0)return;const t=e.touches[0],dx=t.clientX-t0.x,dy=t.clientY-t0.y;
+ if(!t0.ax){if(Math.abs(dx)<8&&Math.abs(dy)<8)return;t0.ax=Math.abs(dx)>Math.abs(dy)?'x':(dy>0&&t0.top&&pn.scrollTop<=0?'y':'n')}
+ if(t0.ax==='n')return;
+ e.preventDefault();t0.dx=dx;t0.dy=dy;
+ if(t0.ax==='x'){const edge=(idx===0&&dx>0)||(idx===list.length-1&&dx<0);pn.style.transform=`translateX(${edge?dx*.3:dx}px) rotate(${dx/60}deg)`}
+ else{const y=Math.max(0,dy);pn.style.transform=`translateY(${y}px) scale(${1-Math.min(y,400)/2400})`;bd.style.opacity=String(1-Math.min(y,300)/450)}
+},{passive:false});
+pn.addEventListener('touchend',()=>{
+ if(!t0||!t0.ax||t0.ax==='n'){t0=null;return}
+ const v=Math.abs(t0.ax==='x'?t0.dx:t0.dy)/Math.max(1,Date.now()-t0.t);
+ if(t0.ax==='x'&&(Math.abs(t0.dx)>70||v>.5)&&!((idx===0&&t0.dx>0)||(idx===list.length-1&&t0.dx<0))){go(t0.dx<0?1:-1)}
+ else if(t0.ax==='y'&&(t0.dy>110||v>.6)){bd.style.opacity='';closeCard()}
+ else{const from=pn.style.transform;pn.style.transform='';bd.style.opacity='';if(from)pn.animate([{transform:from},{transform:'none'}],{duration:300,easing:EZ})}
+ t0=null;
+});
+pn.addEventListener('touchcancel',()=>{pn.style.transform='';bd.style.opacity='';t0=null});
+}
+</script>
+</body>
+</html>
